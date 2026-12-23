@@ -36,7 +36,3 @@ One demo company first, multi-company by design.
 ## Quick start
 
 See [`docs/setup.md`](docs/setup.md).
-
-## Flutter app
-
-Separate repository, owned by the mobile team. See [ADR-004](docs/decisions/004-repo-layout.md).
